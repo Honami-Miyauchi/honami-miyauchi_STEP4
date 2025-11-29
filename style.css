@@ -1,0 +1,58 @@
+/* 全体ベースの設定 */
+@charset "UTF-8";
+
+body {
+    font-family: "Yu Gothic", "Helvetica", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* 各要素に余白をつけて整える */
+main, section, header, footer, aside, nav {
+  max-width: 800px;
+  padding: 0px;
+}
+
+.container{
+  background-color: #ccc;
+  color: #333;
+  width: 800px;
+  text-align: center;
+  padding: 20px;
+}
+
+ .form-container {
+  background-color: #fff; 
+  width: 400px;         
+  margin: 20px auto;      
+  padding: 20px;
+}
+
+/* header */
+header {
+  color: black;
+  padding: 20px 0;
+  }
+
+ /* aside */
+ aside {
+ flex: 5;
+.table {
+display: inline-block;
+font-weight: bold;
+text-align: left;
+}
+table{   
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+button {
+background-color: #0000FF;
+color: #fff;
+display: block;
+margin-left: 0;
+}
+
+}
